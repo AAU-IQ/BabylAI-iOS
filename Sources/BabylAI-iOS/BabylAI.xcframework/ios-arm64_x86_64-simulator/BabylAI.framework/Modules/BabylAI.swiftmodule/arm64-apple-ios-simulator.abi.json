@@ -12909,29 +12909,6 @@
           },
           {
             "kind": "Function",
-            "name": "waitForConnection",
-            "printedName": "waitForConnection()",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Void",
-                "printedName": "()"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:7BabylAI11AblyServiceC17waitForConnectionyyYaKF",
-            "mangledName": "$s7BabylAI11AblyServiceC17waitForConnectionyyYaKF",
-            "moduleName": "BabylAI",
-            "declAttributes": [
-              "Final",
-              "AccessControl",
-              "RawDocComment"
-            ],
-            "throwing": true,
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
             "name": "stopConnection",
             "printedName": "stopConnection()",
             "children": [
@@ -12953,35 +12930,14 @@
           },
           {
             "kind": "Function",
-            "name": "isConnected",
-            "printedName": "isConnected()",
+            "name": "joinGroup",
+            "printedName": "joinGroup(tenantId:sessionId:)",
             "children": [
               {
                 "kind": "TypeNominal",
                 "name": "Bool",
                 "printedName": "Swift.Bool",
                 "usr": "s:Sb"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:7BabylAI11AblyServiceC11isConnectedSbyF",
-            "mangledName": "$s7BabylAI11AblyServiceC11isConnectedSbyF",
-            "moduleName": "BabylAI",
-            "declAttributes": [
-              "Final",
-              "AccessControl"
-            ],
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
-            "name": "joinGroup",
-            "printedName": "joinGroup(tenantId:sessionId:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Void",
-                "printedName": "()"
               },
               {
                 "kind": "TypeNominal",
@@ -12997,60 +12953,15 @@
               }
             ],
             "declKind": "Func",
-            "usr": "s:7BabylAI11AblyServiceC9joinGroup8tenantId07sessionH0ySS_SStF",
-            "mangledName": "$s7BabylAI11AblyServiceC9joinGroup8tenantId07sessionH0ySS_SStF",
+            "usr": "s:7BabylAI11AblyServiceC9joinGroup8tenantId07sessionH0SbSS_SStYaF",
+            "mangledName": "$s7BabylAI11AblyServiceC9joinGroup8tenantId07sessionH0SbSS_SStYaF",
             "moduleName": "BabylAI",
             "declAttributes": [
               "Final",
               "AccessControl",
+              "Custom",
               "RawDocComment"
             ],
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
-            "name": "waitForSubscription",
-            "printedName": "waitForSubscription()",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Void",
-                "printedName": "()"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:7BabylAI11AblyServiceC19waitForSubscriptionyyYaKF",
-            "mangledName": "$s7BabylAI11AblyServiceC19waitForSubscriptionyyYaKF",
-            "moduleName": "BabylAI",
-            "declAttributes": [
-              "Final",
-              "AccessControl",
-              "RawDocComment"
-            ],
-            "throwing": true,
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
-            "name": "ensureReady",
-            "printedName": "ensureReady()",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Void",
-                "printedName": "()"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:7BabylAI11AblyServiceC11ensureReadyyyYaKF",
-            "mangledName": "$s7BabylAI11AblyServiceC11ensureReadyyyYaKF",
-            "moduleName": "BabylAI",
-            "declAttributes": [
-              "Final",
-              "AccessControl",
-              "RawDocComment"
-            ],
-            "throwing": true,
             "funcSelfKind": "NonMutating"
           }
         ],
@@ -18863,6 +18774,27 @@
       "value": "\"agent-joined\""
     },
     {
+      "filePath": "\/Users\/abd\/AAU\/babylai-ios-sdk\/BabylAI\/Sources\/Core\/Services\/AblyService.swift",
+      "kind": "IntegerLiteral",
+      "offset": 409,
+      "length": 1,
+      "value": "3"
+    },
+    {
+      "filePath": "\/Users\/abd\/AAU\/babylai-ios-sdk\/BabylAI\/Sources\/Core\/Services\/AblyService.swift",
+      "kind": "IntegerLiteral",
+      "offset": 454,
+      "length": 2,
+      "value": "10"
+    },
+    {
+      "filePath": "\/Users\/abd\/AAU\/babylai-ios-sdk\/BabylAI\/Sources\/Core\/Services\/AblyService.swift",
+      "kind": "IntegerLiteral",
+      "offset": 508,
+      "length": 13,
+      "value": "2000000000"
+    },
+    {
       "filePath": "\/Users\/abd\/AAU\/babylai-ios-sdk\/BabylAI\/Sources\/Core\/Services\/AttachmentAllowlist.swift",
       "kind": "IntegerLiteral",
       "offset": 876,
@@ -19011,85 +18943,92 @@
     },
     {
       "filePath": "\/Users\/abd\/AAU\/babylai-ios-sdk\/BabylAI\/Sources\/Core\/Services\/ChatSessionManager.swift",
+      "kind": "StringLiteral",
+      "offset": 448,
+      "length": 33,
+      "value": "\"Realtime channel did not attach\""
+    },
+    {
+      "filePath": "\/Users\/abd\/AAU\/babylai-ios-sdk\/BabylAI\/Sources\/Core\/Services\/ChatSessionManager.swift",
       "kind": "Array",
-      "offset": 633,
+      "offset": 716,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/abd\/AAU\/babylai-ios-sdk\/BabylAI\/Sources\/Core\/Services\/ChatSessionManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 673,
+      "offset": 756,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/abd\/AAU\/babylai-ios-sdk\/BabylAI\/Sources\/Core\/Services\/ChatSessionManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 984,
+      "offset": 1067,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/abd\/AAU\/babylai-ios-sdk\/BabylAI\/Sources\/Core\/Services\/ChatSessionManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 1027,
+      "offset": 1110,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/abd\/AAU\/babylai-ios-sdk\/BabylAI\/Sources\/Core\/Services\/ChatSessionManager.swift",
       "kind": "Array",
-      "offset": 2791,
+      "offset": 2874,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/abd\/AAU\/babylai-ios-sdk\/BabylAI\/Sources\/Core\/Services\/ChatSessionManager.swift",
       "kind": "Array",
-      "offset": 2821,
+      "offset": 2904,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/abd\/AAU\/babylai-ios-sdk\/BabylAI\/Sources\/Core\/Services\/ChatSessionManager.swift",
       "kind": "Array",
-      "offset": 8548,
+      "offset": 8443,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/abd\/AAU\/babylai-ios-sdk\/BabylAI\/Sources\/Core\/Services\/ChatSessionManager.swift",
       "kind": "Array",
-      "offset": 8578,
+      "offset": 8473,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/abd\/AAU\/babylai-ios-sdk\/BabylAI\/Sources\/Core\/Services\/ChatSessionManager.swift",
       "kind": "Array",
-      "offset": 16924,
+      "offset": 18377,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/abd\/AAU\/babylai-ios-sdk\/BabylAI\/Sources\/Core\/Services\/ChatSessionManager.swift",
       "kind": "Array",
-      "offset": 16954,
+      "offset": 18407,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/abd\/AAU\/babylai-ios-sdk\/BabylAI\/Sources\/Core\/Services\/ChatSessionManager.swift",
       "kind": "Array",
-      "offset": 19976,
+      "offset": 19127,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/abd\/AAU\/babylai-ios-sdk\/BabylAI\/Sources\/Core\/Services\/ChatSessionManager.swift",
       "kind": "Array",
-      "offset": 20006,
+      "offset": 19157,
       "length": 2,
       "value": "[]"
     },

@@ -389,12 +389,8 @@ final public class AblyService {
   public init()
   final public func initializeConnection(ablyToken: Swift::String)
   final public func startConnection()
-  final public func waitForConnection() async throws
   final public func stopConnection()
-  final public func isConnected() -> Swift::Bool
-  final public func joinGroup(tenantId: Swift::String, sessionId: Swift::String)
-  final public func waitForSubscription() async throws
-  final public func ensureReady() async throws
+  @_Concurrency::MainActor final public func joinGroup(tenantId: Swift::String, sessionId: Swift::String) async -> Swift::Bool
   @objc deinit
 }
 @usableFromInline
