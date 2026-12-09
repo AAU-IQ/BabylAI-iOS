@@ -373,11 +373,14 @@ public struct Session : Swift::Codable, Swift::Equatable {
   public let id: Swift::String
   public let tenantId: Swift::String
   public let optionId: Swift::String?
+  public let helpScreenId: Swift::String?
+  public let status: Swift::Int?
+  public let assignedAgentId: Swift::String?
   public let messages: [BabylAI::SenderMessage]
-  public init(id: Swift::String, tenantId: Swift::String, optionId: Swift::String? = nil, messages: [BabylAI::SenderMessage])
+  public init(id: Swift::String, tenantId: Swift::String, optionId: Swift::String? = nil, helpScreenId: Swift::String? = nil, status: Swift::Int? = nil, assignedAgentId: Swift::String? = nil, messages: [BabylAI::SenderMessage])
+  public init(from decoder: any Swift::Decoder) throws
   public static func == (a: BabylAI::Session, b: BabylAI::Session) -> Swift::Bool
   public func encode(to encoder: any Swift::Encoder) throws
-  public init(from decoder: any Swift::Decoder) throws
 }
 final public class AblyService {
   final public var onMessageReceived: ((BabylAI::Message) -> Swift::Void)?
@@ -495,7 +498,7 @@ public enum NetworkError : Swift::Error, Foundation::LocalizedError {
   case requestFailed(any Swift::Error)
   case invalidResponse
   case decodingError(any Swift::Error)
-  case unexpectedStatusCode(Swift::Int)
+  case unexpectedStatusCode(Swift::Int, errorCode: Swift::String? = nil)
   case noData
   public var errorDescription: Swift::String? {
     get
@@ -545,6 +548,21 @@ public enum Endpoints {
       get
     }
   }
+  public struct ChatHistory : BabylAI::EndpointPath {
+    public var fullPath: Swift::String {
+      get
+    }
+  }
+  public struct ChatHistoryMessages : BabylAI::EndpointPath {
+    public var fullPath: Swift::String {
+      get
+    }
+  }
+  public struct ResumeChat : BabylAI::EndpointPath {
+    public var fullPath: Swift::String {
+      get
+    }
+  }
   public struct PresignUpload : BabylAI::EndpointPath {
     public var fullPath: Swift::String {
       get
@@ -584,7 +602,7 @@ public enum BabylAITheme : Swift::String {
 }
 @_hasMissingDesignatedInitializers final public class BabylAISDK {
   public static let shared: BabylAI::BabylAISDK
-  final public func initialize(with config: BabylAI::EnvironmentConfig, locale: BabylAI::BabylAILocale, userInfo: [Swift::String : Any]? = nil, themeConfig: BabylAI::ThemeConfig? = nil, onMessageReceived: ((Swift::String) -> Swift::Void)? = nil, onErrorReceived: ((BabylAI::BabylAIError) -> Swift::Void)? = nil)
+  final public func initialize(with config: BabylAI::EnvironmentConfig, locale: BabylAI::BabylAILocale, userInfo: [Swift::String : Any]? = nil, themeConfig: BabylAI::ThemeConfig? = nil, enableHistory: Swift::Bool = false, onMessageReceived: ((Swift::String) -> Swift::Void)? = nil, onErrorReceived: ((BabylAI::BabylAIError) -> Swift::Void)? = nil)
   @_Concurrency::MainActor final public func reset()
   final public func setTokenCallback(_ callback: @escaping () async throws -> Swift::String)
   final public func setErrorCallback(_ callback: @escaping (BabylAI::BabylAIError) -> Swift::Void)
