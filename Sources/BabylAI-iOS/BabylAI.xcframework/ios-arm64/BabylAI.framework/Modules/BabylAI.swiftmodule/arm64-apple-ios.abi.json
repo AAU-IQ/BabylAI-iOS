@@ -2801,6 +2801,339 @@
         "name": "Foundation",
         "printedName": "Foundation",
         "declKind": "Import",
+        "moduleName": "BabylAI"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "BabylAIConversationOpenFailure",
+        "printedName": "BabylAIConversationOpenFailure",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "invalidId",
+            "printedName": "invalidId",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(BabylAI.BabylAIConversationOpenFailure.Type) -> BabylAI.BabylAIConversationOpenFailure",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "BabylAIConversationOpenFailure",
+                    "printedName": "BabylAI.BabylAIConversationOpenFailure",
+                    "usr": "s:7BabylAI0A25AIConversationOpenFailureO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "BabylAI.BabylAIConversationOpenFailure.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "BabylAIConversationOpenFailure",
+                        "printedName": "BabylAI.BabylAIConversationOpenFailure",
+                        "usr": "s:7BabylAI0A25AIConversationOpenFailureO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:7BabylAI0A25AIConversationOpenFailureO9invalidIdyA2CmF",
+            "mangledName": "$s7BabylAI0A25AIConversationOpenFailureO9invalidIdyA2CmF",
+            "moduleName": "BabylAI"
+          },
+          {
+            "kind": "Var",
+            "name": "notInitialized",
+            "printedName": "notInitialized",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(BabylAI.BabylAIConversationOpenFailure.Type) -> BabylAI.BabylAIConversationOpenFailure",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "BabylAIConversationOpenFailure",
+                    "printedName": "BabylAI.BabylAIConversationOpenFailure",
+                    "usr": "s:7BabylAI0A25AIConversationOpenFailureO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "BabylAI.BabylAIConversationOpenFailure.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "BabylAIConversationOpenFailure",
+                        "printedName": "BabylAI.BabylAIConversationOpenFailure",
+                        "usr": "s:7BabylAI0A25AIConversationOpenFailureO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:7BabylAI0A25AIConversationOpenFailureO14notInitializedyA2CmF",
+            "mangledName": "$s7BabylAI0A25AIConversationOpenFailureO14notInitializedyA2CmF",
+            "moduleName": "BabylAI"
+          },
+          {
+            "kind": "Var",
+            "name": "notFound",
+            "printedName": "notFound",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(BabylAI.BabylAIConversationOpenFailure.Type) -> BabylAI.BabylAIConversationOpenFailure",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "BabylAIConversationOpenFailure",
+                    "printedName": "BabylAI.BabylAIConversationOpenFailure",
+                    "usr": "s:7BabylAI0A25AIConversationOpenFailureO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "BabylAI.BabylAIConversationOpenFailure.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "BabylAIConversationOpenFailure",
+                        "printedName": "BabylAI.BabylAIConversationOpenFailure",
+                        "usr": "s:7BabylAI0A25AIConversationOpenFailureO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:7BabylAI0A25AIConversationOpenFailureO8notFoundyA2CmF",
+            "mangledName": "$s7BabylAI0A25AIConversationOpenFailureO8notFoundyA2CmF",
+            "moduleName": "BabylAI"
+          },
+          {
+            "kind": "Var",
+            "name": "historyDisabled",
+            "printedName": "historyDisabled",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(BabylAI.BabylAIConversationOpenFailure.Type) -> BabylAI.BabylAIConversationOpenFailure",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "BabylAIConversationOpenFailure",
+                    "printedName": "BabylAI.BabylAIConversationOpenFailure",
+                    "usr": "s:7BabylAI0A25AIConversationOpenFailureO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "BabylAI.BabylAIConversationOpenFailure.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "BabylAIConversationOpenFailure",
+                        "printedName": "BabylAI.BabylAIConversationOpenFailure",
+                        "usr": "s:7BabylAI0A25AIConversationOpenFailureO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:7BabylAI0A25AIConversationOpenFailureO15historyDisabledyA2CmF",
+            "mangledName": "$s7BabylAI0A25AIConversationOpenFailureO15historyDisabledyA2CmF",
+            "moduleName": "BabylAI"
+          },
+          {
+            "kind": "Var",
+            "name": "authenticationFailed",
+            "printedName": "authenticationFailed",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(BabylAI.BabylAIConversationOpenFailure.Type) -> BabylAI.BabylAIConversationOpenFailure",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "BabylAIConversationOpenFailure",
+                    "printedName": "BabylAI.BabylAIConversationOpenFailure",
+                    "usr": "s:7BabylAI0A25AIConversationOpenFailureO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "BabylAI.BabylAIConversationOpenFailure.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "BabylAIConversationOpenFailure",
+                        "printedName": "BabylAI.BabylAIConversationOpenFailure",
+                        "usr": "s:7BabylAI0A25AIConversationOpenFailureO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:7BabylAI0A25AIConversationOpenFailureO20authenticationFailedyA2CmF",
+            "mangledName": "$s7BabylAI0A25AIConversationOpenFailureO20authenticationFailedyA2CmF",
+            "moduleName": "BabylAI"
+          },
+          {
+            "kind": "Var",
+            "name": "hashValue",
+            "printedName": "hashValue",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7BabylAI0A25AIConversationOpenFailureO9hashValueSivp",
+            "mangledName": "$s7BabylAI0A25AIConversationOpenFailureO9hashValueSivp",
+            "moduleName": "BabylAI",
+            "implicit": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7BabylAI0A25AIConversationOpenFailureO9hashValueSivg",
+                "mangledName": "$s7BabylAI0A25AIConversationOpenFailureO9hashValueSivg",
+                "moduleName": "BabylAI",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "hash",
+            "printedName": "hash(into:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Hasher",
+                "printedName": "Swift.Hasher",
+                "paramValueOwnership": "InOut",
+                "usr": "s:s6HasherV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:7BabylAI0A25AIConversationOpenFailureO4hash4intoys6HasherVz_tF",
+            "mangledName": "$s7BabylAI0A25AIConversationOpenFailureO4hash4intoys6HasherVz_tF",
+            "moduleName": "BabylAI",
+            "implicit": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "==",
+            "printedName": "==(_:_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "BabylAIConversationOpenFailure",
+                "printedName": "BabylAI.BabylAIConversationOpenFailure",
+                "usr": "s:7BabylAI0A25AIConversationOpenFailureO"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "BabylAIConversationOpenFailure",
+                "printedName": "BabylAI.BabylAIConversationOpenFailure",
+                "usr": "s:7BabylAI0A25AIConversationOpenFailureO"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:7BabylAI0A25AIConversationOpenFailureO2eeoiySbAC_ACtFZ",
+            "mangledName": "$s7BabylAI0A25AIConversationOpenFailureO2eeoiySbAC_ACtFZ",
+            "moduleName": "BabylAI",
+            "static": true,
+            "implicit": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "s:7BabylAI0A25AIConversationOpenFailureO",
+        "mangledName": "$s7BabylAI0A25AIConversationOpenFailureO",
+        "moduleName": "BabylAI",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
         "moduleName": "BabylAI",
         "declAttributes": [
           "RawDocComment"
@@ -13271,6 +13604,13 @@
         "name": "Foundation",
         "printedName": "Foundation",
         "declKind": "Import",
+        "moduleName": "BabylAI"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
         "moduleName": "BabylAI",
         "declAttributes": [
           "RawDocComment"
@@ -14571,6 +14911,13 @@
         "name": "Foundation",
         "printedName": "Foundation",
         "declKind": "Import",
+        "moduleName": "BabylAI"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
         "moduleName": "BabylAI",
         "declAttributes": [
           "RawDocComment"
@@ -14611,6 +14958,13 @@
         "kind": "Import",
         "name": "Combine",
         "printedName": "Combine",
+        "declKind": "Import",
+        "moduleName": "BabylAI"
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
         "declKind": "Import",
         "moduleName": "BabylAI"
       },
@@ -16552,6 +16906,13 @@
             "mangledName": "$ss8CopyableP"
           }
         ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "BabylAI"
       },
       {
         "kind": "Import",
@@ -18704,6 +19065,488 @@
           },
           {
             "kind": "Function",
+            "name": "conversationView",
+            "printedName": "conversationView(conversationId:onOpened:onFailed:onMessageReceived:onErrorReceived:onDismiss:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "OpaqueTypeArchetype",
+                "printedName": "some SwiftUI.View",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "View",
+                    "printedName": "SwiftUI.View",
+                    "usr": "s:7SwiftUI4ViewP"
+                  }
+                ]
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "((Swift.String, Swift.Bool) -> ())?",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(Swift.String, Swift.Bool) -> ()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Void",
+                        "printedName": "()"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Tuple",
+                        "printedName": "(Swift.String, Swift.Bool)",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "String",
+                            "printedName": "Swift.String",
+                            "usr": "s:SS"
+                          },
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Bool",
+                            "printedName": "Swift.Bool",
+                            "usr": "s:Sb"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "((Swift.String, BabylAI.BabylAIConversationOpenFailure) -> ())?",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(Swift.String, BabylAI.BabylAIConversationOpenFailure) -> ()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Void",
+                        "printedName": "()"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Tuple",
+                        "printedName": "(Swift.String, BabylAI.BabylAIConversationOpenFailure)",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "String",
+                            "printedName": "Swift.String",
+                            "usr": "s:SS"
+                          },
+                          {
+                            "kind": "TypeNominal",
+                            "name": "BabylAIConversationOpenFailure",
+                            "printedName": "BabylAI.BabylAIConversationOpenFailure",
+                            "usr": "s:7BabylAI0A25AIConversationOpenFailureO"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "((Swift.String) -> ())?",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(Swift.String) -> ()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Void",
+                        "printedName": "()"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ]
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "((BabylAI.BabylAIError) -> ())?",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(BabylAI.BabylAIError) -> ()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Void",
+                        "printedName": "()"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "BabylAIError",
+                        "printedName": "BabylAI.BabylAIError",
+                        "usr": "s:7BabylAI0A7AIErrorO"
+                      }
+                    ]
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "(() -> ())?",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "() -> ()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Void",
+                        "printedName": "()"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Void",
+                        "printedName": "()"
+                      }
+                    ]
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:7BabylAI0A5AISDKC16conversationView0D2Id8onOpened0G6Failed0G15MessageReceived0g5ErrorK00G7DismissQrSS_ySS_SbtcSgySS_AA0A25AIConversationOpenFailureOtcSgySScSgyAA0A7AIErrorOcSgyycSgtF",
+            "mangledName": "$s7BabylAI0A5AISDKC16conversationView0D2Id8onOpened0G6Failed0G15MessageReceived0g5ErrorK00G7DismissQrSS_ySS_SbtcSgySS_AA0A25AIConversationOpenFailureOtcSgySScSgyAA0A7AIErrorOcSgyycSgtF",
+            "moduleName": "BabylAI",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "Custom",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "conversationViewController",
+            "printedName": "conversationViewController(theme:conversationId:onOpened:onFailed:onMessageReceived:onErrorReceived:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "UIViewController",
+                "printedName": "UIKit.UIViewController",
+                "usr": "c:objc(cs)UIViewController"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "BabylAITheme",
+                "printedName": "BabylAI.BabylAITheme",
+                "usr": "s:7BabylAI0A7AIThemeO"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "((Swift.String, Swift.Bool) -> ())?",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(Swift.String, Swift.Bool) -> ()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Void",
+                        "printedName": "()"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Tuple",
+                        "printedName": "(Swift.String, Swift.Bool)",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "String",
+                            "printedName": "Swift.String",
+                            "usr": "s:SS"
+                          },
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Bool",
+                            "printedName": "Swift.Bool",
+                            "usr": "s:Sb"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "((Swift.String, BabylAI.BabylAIConversationOpenFailure) -> ())?",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(Swift.String, BabylAI.BabylAIConversationOpenFailure) -> ()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Void",
+                        "printedName": "()"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Tuple",
+                        "printedName": "(Swift.String, BabylAI.BabylAIConversationOpenFailure)",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "String",
+                            "printedName": "Swift.String",
+                            "usr": "s:SS"
+                          },
+                          {
+                            "kind": "TypeNominal",
+                            "name": "BabylAIConversationOpenFailure",
+                            "printedName": "BabylAI.BabylAIConversationOpenFailure",
+                            "usr": "s:7BabylAI0A25AIConversationOpenFailureO"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "((Swift.String) -> ())?",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(Swift.String) -> ()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Void",
+                        "printedName": "()"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ]
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "((BabylAI.BabylAIError) -> ())?",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(BabylAI.BabylAIError) -> ()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Void",
+                        "printedName": "()"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "BabylAIError",
+                        "printedName": "BabylAI.BabylAIError",
+                        "usr": "s:7BabylAI0A7AIErrorO"
+                      }
+                    ]
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:7BabylAI0A5AISDKC26conversationViewController5theme0D2Id8onOpened0I6Failed0I15MessageReceived0i5ErrorM0So06UIViewF0CAA0A7AIThemeO_SSySS_SbtcSgySS_AA0A25AIConversationOpenFailureOtcSgySScSgyAA0A7AIErrorOcSgtF",
+            "mangledName": "$s7BabylAI0A5AISDKC26conversationViewController5theme0D2Id8onOpened0I6Failed0I15MessageReceived0i5ErrorM0So06UIViewF0CAA0A7AIThemeO_SSySS_SbtcSgySS_AA0A25AIConversationOpenFailureOtcSgySScSgyAA0A7AIErrorOcSgtF",
+            "moduleName": "BabylAI",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "Custom",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "presentConversation",
+            "printedName": "presentConversation(theme:conversationId:onOpened:onFailed:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "BabylAITheme",
+                "printedName": "BabylAI.BabylAITheme",
+                "usr": "s:7BabylAI0A7AIThemeO"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "((Swift.String, Swift.Bool) -> ())?",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(Swift.String, Swift.Bool) -> ()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Void",
+                        "printedName": "()"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Tuple",
+                        "printedName": "(Swift.String, Swift.Bool)",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "String",
+                            "printedName": "Swift.String",
+                            "usr": "s:SS"
+                          },
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Bool",
+                            "printedName": "Swift.Bool",
+                            "usr": "s:Sb"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "((Swift.String, BabylAI.BabylAIConversationOpenFailure) -> ())?",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(Swift.String, BabylAI.BabylAIConversationOpenFailure) -> ()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Void",
+                        "printedName": "()"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Tuple",
+                        "printedName": "(Swift.String, BabylAI.BabylAIConversationOpenFailure)",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "String",
+                            "printedName": "Swift.String",
+                            "usr": "s:SS"
+                          },
+                          {
+                            "kind": "TypeNominal",
+                            "name": "BabylAIConversationOpenFailure",
+                            "printedName": "BabylAI.BabylAIConversationOpenFailure",
+                            "usr": "s:7BabylAI0A25AIConversationOpenFailureO"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:7BabylAI0A5AISDKC19presentConversation5theme14conversationId8onOpened0I6FailedyAA0A7AIThemeO_SSySS_SbtcSgySS_AA0A25AIConversationOpenFailureOtcSgtF",
+            "mangledName": "$s7BabylAI0A5AISDKC19presentConversation5theme14conversationId8onOpened0I6FailedyAA0A7AIThemeO_SSySS_SbtcSgySS_AA0A25AIConversationOpenFailureOtcSgtF",
+            "moduleName": "BabylAI",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "Custom",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
             "name": "viewerController",
             "printedName": "viewerController(theme:isDirect:screenId:onMessageReceived:onErrorReceived:)",
             "children": [
@@ -19395,6 +20238,55 @@
       "value": "2000000000"
     },
     {
+      "filePath": "\/Users\/abd\/AAU\/babyl\/babylai-ios-sdk\/BabylAI\/Sources\/Core\/Services\/AblyService.swift",
+      "kind": "StringLiteral",
+      "offset": 592,
+      "length": 9,
+      "value": "\"viewing\""
+    },
+    {
+      "filePath": "\/Users\/abd\/AAU\/babyl\/babylai-ios-sdk\/BabylAI\/Sources\/Core\/Services\/AblyService.swift",
+      "kind": "StringLiteral",
+      "offset": 628,
+      "length": 6,
+      "value": "\"left\""
+    },
+    {
+      "filePath": "\/Users\/abd\/AAU\/babyl\/babylai-ios-sdk\/BabylAI\/Sources\/Core\/Services\/AblyService.swift",
+      "kind": "IntegerLiteral",
+      "offset": 683,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/abd\/AAU\/babyl\/babylai-ios-sdk\/BabylAI\/Sources\/Core\/Services\/AblyService.swift",
+      "kind": "IntegerLiteral",
+      "offset": 741,
+      "length": 13,
+      "value": "2000000000"
+    },
+    {
+      "filePath": "\/Users\/abd\/AAU\/babyl\/babylai-ios-sdk\/BabylAI\/Sources\/Core\/Services\/AblyService.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1141,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/abd\/AAU\/babyl\/babylai-ios-sdk\/BabylAI\/Sources\/Core\/Services\/AblyService.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1287,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/abd\/AAU\/babyl\/babylai-ios-sdk\/BabylAI\/Sources\/Core\/Services\/AblyService.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1434,
+      "length": 1,
+      "value": "0"
+    },
+    {
       "filePath": "\/Users\/abd\/AAU\/babyl\/babylai-ios-sdk\/BabylAI\/Sources\/Core\/Services\/AttachmentAllowlist.swift",
       "kind": "IntegerLiteral",
       "offset": 876,
@@ -19563,6 +20455,62 @@
       "value": "100"
     },
     {
+      "filePath": "\/Users\/abd\/AAU\/babyl\/babylai-ios-sdk\/BabylAI\/Sources\/Core\/Services\/ChatPresenceTracker.swift",
+      "kind": "BooleanLiteral",
+      "offset": 333,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/abd\/AAU\/babyl\/babylai-ios-sdk\/BabylAI\/Sources\/Core\/Services\/ChatPresenceTracker.swift",
+      "kind": "BooleanLiteral",
+      "offset": 369,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/abd\/AAU\/babyl\/babylai-ios-sdk\/BabylAI\/Sources\/Core\/Services\/ChatPresenceTracker.swift",
+      "kind": "BooleanLiteral",
+      "offset": 409,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/abd\/AAU\/babyl\/babylai-ios-sdk\/BabylAI\/Sources\/Core\/Services\/ChatPresenceTracker.swift",
+      "kind": "BooleanLiteral",
+      "offset": 445,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/abd\/AAU\/babyl\/babylai-ios-sdk\/BabylAI\/Sources\/Core\/Services\/ChatPresenceTracker.swift",
+      "kind": "BooleanLiteral",
+      "offset": 479,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/abd\/AAU\/babyl\/babylai-ios-sdk\/BabylAI\/Sources\/Core\/Services\/ChatPresenceTracker.swift",
+      "kind": "BooleanLiteral",
+      "offset": 518,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/abd\/AAU\/babyl\/babylai-ios-sdk\/BabylAI\/Sources\/Core\/Services\/ChatPresenceTracker.swift",
+      "kind": "BooleanLiteral",
+      "offset": 552,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/abd\/AAU\/babyl\/babylai-ios-sdk\/BabylAI\/Sources\/Core\/Services\/ChatPresenceTracker.swift",
+      "kind": "IntegerLiteral",
+      "offset": 592,
+      "length": 1,
+      "value": "0"
+    },
+    {
       "filePath": "\/Users\/abd\/AAU\/babyl\/babylai-ios-sdk\/BabylAI\/Sources\/Core\/Services\/ChatSessionManager.swift",
       "kind": "StringLiteral",
       "offset": 448,
@@ -19579,84 +20527,98 @@
     {
       "filePath": "\/Users\/abd\/AAU\/babyl\/babylai-ios-sdk\/BabylAI\/Sources\/Core\/Services\/ChatSessionManager.swift",
       "kind": "Array",
-      "offset": 820,
+      "offset": 1165,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/abd\/AAU\/babyl\/babylai-ios-sdk\/BabylAI\/Sources\/Core\/Services\/ChatSessionManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 860,
+      "offset": 1205,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/abd\/AAU\/babyl\/babylai-ios-sdk\/BabylAI\/Sources\/Core\/Services\/ChatSessionManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 1171,
+      "offset": 1594,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/abd\/AAU\/babyl\/babylai-ios-sdk\/BabylAI\/Sources\/Core\/Services\/ChatSessionManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 1214,
+      "offset": 1637,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/abd\/AAU\/babyl\/babylai-ios-sdk\/BabylAI\/Sources\/Core\/Services\/ChatSessionManager.swift",
       "kind": "Array",
-      "offset": 3242,
+      "offset": 2025,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/abd\/AAU\/babyl\/babylai-ios-sdk\/BabylAI\/Sources\/Core\/Services\/ChatSessionManager.swift",
       "kind": "Array",
-      "offset": 3272,
+      "offset": 2088,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/abd\/AAU\/babyl\/babylai-ios-sdk\/BabylAI\/Sources\/Core\/Services\/ChatSessionManager.swift",
       "kind": "Array",
-      "offset": 8804,
+      "offset": 5382,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/abd\/AAU\/babyl\/babylai-ios-sdk\/BabylAI\/Sources\/Core\/Services\/ChatSessionManager.swift",
       "kind": "Array",
-      "offset": 8834,
+      "offset": 5412,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/abd\/AAU\/babyl\/babylai-ios-sdk\/BabylAI\/Sources\/Core\/Services\/ChatSessionManager.swift",
       "kind": "Array",
-      "offset": 21113,
+      "offset": 10944,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/abd\/AAU\/babyl\/babylai-ios-sdk\/BabylAI\/Sources\/Core\/Services\/ChatSessionManager.swift",
       "kind": "Array",
-      "offset": 21143,
+      "offset": 10974,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/abd\/AAU\/babyl\/babylai-ios-sdk\/BabylAI\/Sources\/Core\/Services\/ChatSessionManager.swift",
       "kind": "Array",
-      "offset": 21799,
+      "offset": 23741,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/abd\/AAU\/babyl\/babylai-ios-sdk\/BabylAI\/Sources\/Core\/Services\/ChatSessionManager.swift",
       "kind": "Array",
-      "offset": 21829,
+      "offset": 23771,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/abd\/AAU\/babyl\/babylai-ios-sdk\/BabylAI\/Sources\/Core\/Services\/ChatSessionManager.swift",
+      "kind": "Array",
+      "offset": 24427,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/abd\/AAU\/babyl\/babylai-ios-sdk\/BabylAI\/Sources\/Core\/Services\/ChatSessionManager.swift",
+      "kind": "Array",
+      "offset": 24457,
       "length": 2,
       "value": "[]"
     },
@@ -19796,16 +20758,23 @@
     {
       "filePath": "\/Users\/abd\/AAU\/babyl\/babylai-ios-sdk\/BabylAI\/Sources\/Core\/ViewModels\/ChatSessionViewModel.swift",
       "kind": "Array",
-      "offset": 1420,
+      "offset": 1821,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/abd\/AAU\/babyl\/babylai-ios-sdk\/BabylAI\/Sources\/Core\/ViewModels\/ChatSessionViewModel.swift",
       "kind": "Array",
-      "offset": 1450,
+      "offset": 1851,
       "length": 2,
       "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/abd\/AAU\/babyl\/babylai-ios-sdk\/BabylAI\/Sources\/Core\/ViewModels\/ConversationOpenerViewModel.swift",
+      "kind": "BooleanLiteral",
+      "offset": 610,
+      "length": 5,
+      "value": "false"
     },
     {
       "filePath": "\/Users\/abd\/AAU\/babyl\/babylai-ios-sdk\/BabylAI\/Sources\/Core\/ViewModels\/HistoryChatViewModel.swift",
@@ -20825,14 +21794,14 @@
     {
       "filePath": "\/Users\/abd\/AAU\/babyl\/babylai-ios-sdk\/BabylAI\/Sources\/Network\/Http\/NetworkClient.swift",
       "kind": "StringLiteral",
-      "offset": 3451,
+      "offset": 3498,
       "length": 6,
       "value": "\"Code\""
     },
     {
       "filePath": "\/Users\/abd\/AAU\/babyl\/babylai-ios-sdk\/BabylAI\/Sources\/Network\/Http\/NetworkClient.swift",
       "kind": "StringLiteral",
-      "offset": 3553,
+      "offset": 3600,
       "length": 7,
       "value": "\"Error\""
     },
@@ -20844,11 +21813,53 @@
       "value": "\"CHAT_SESSION_CLOSED\""
     },
     {
+      "filePath": "\/Users\/abd\/AAU\/babyl\/babylai-ios-sdk\/BabylAI\/Sources\/Network\/Http\/NetworkError.swift",
+      "kind": "StringLiteral",
+      "offset": 1044,
+      "length": 24,
+      "value": "\"CHAT_SESSION_NOT_FOUND\""
+    },
+    {
+      "filePath": "\/Users\/abd\/AAU\/babyl\/babylai-ios-sdk\/BabylAI\/Sources\/Network\/Http\/NetworkError.swift",
+      "kind": "StringLiteral",
+      "offset": 1109,
+      "length": 22,
+      "value": "\"SDK_HISTORY_DISABLED\""
+    },
+    {
+      "filePath": "\/Users\/abd\/AAU\/babyl\/babylai-ios-sdk\/BabylAI\/Sources\/Network\/Http\/NetworkError.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1168,
+      "length": 3,
+      "value": "401"
+    },
+    {
+      "filePath": "\/Users\/abd\/AAU\/babyl\/babylai-ios-sdk\/BabylAI\/Sources\/Network\/Http\/NetworkError.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1204,
+      "length": 3,
+      "value": "404"
+    },
+    {
       "filePath": "\/Users\/abd\/AAU\/babyl\/babylai-ios-sdk\/BabylAI\/Sources\/Network\/Http\/NetworkRequest.swift",
       "kind": "Dictionary",
       "offset": 316,
       "length": 3,
       "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/abd\/AAU\/babyl\/babylai-ios-sdk\/BabylAI\/Sources\/Network\/Http\/SdkClientHeader.swift",
+      "kind": "StringLiteral",
+      "offset": 178,
+      "length": 18,
+      "value": "\"X-BabylAI-Client\""
+    },
+    {
+      "filePath": "\/Users\/abd\/AAU\/babyl\/babylai-ios-sdk\/BabylAI\/Sources\/Network\/Http\/SdkClientHeader.swift",
+      "kind": "StringLiteral",
+      "offset": 220,
+      "length": 9,
+      "value": "\"ios-sdk\""
     },
     {
       "filePath": "\/Users\/abd\/AAU\/babyl\/babylai-ios-sdk\/BabylAI\/Sources\/Security\/KeychainManager.swift",
@@ -20888,28 +21899,28 @@
     {
       "filePath": "\/Users\/abd\/AAU\/babyl\/babylai-ios-sdk\/BabylAI\/BabylAI.swift",
       "kind": "BooleanLiteral",
-      "offset": 964,
+      "offset": 1026,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/abd\/AAU\/babyl\/babylai-ios-sdk\/BabylAI\/BabylAI.swift",
       "kind": "BooleanLiteral",
-      "offset": 1214,
+      "offset": 1478,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/abd\/AAU\/babyl\/babylai-ios-sdk\/BabylAI\/BabylAI.swift",
       "kind": "BooleanLiteral",
-      "offset": 6787,
+      "offset": 7051,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/abd\/AAU\/babyl\/babylai-ios-sdk\/BabylAI\/BabylAI.swift",
       "kind": "BooleanLiteral",
-      "offset": 9187,
+      "offset": 15181,
       "length": 5,
       "value": "false"
     },

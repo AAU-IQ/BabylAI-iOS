@@ -126,6 +126,18 @@ public enum AblyMessageActionType : Swift::String, Swift::Codable {
     get
   }
 }
+public enum BabylAIConversationOpenFailure : Swift::Equatable {
+  case invalidId
+  case notInitialized
+  case notFound
+  case historyDisabled
+  case authenticationFailed
+  public static func == (a: BabylAI::BabylAIConversationOpenFailure, b: BabylAI::BabylAIConversationOpenFailure) -> Swift::Bool
+  public func hash(into hasher: inout Swift::Hasher)
+  public var hashValue: Swift::Int {
+    get
+  }
+}
 public enum BabylAIError : Swift::Error, Foundation::LocalizedError {
   case networkError(code: Swift::Int, message: Swift::String)
   case connectionTimeout
@@ -614,6 +626,10 @@ public enum BabylAITheme : Swift::String {
   
   @_Concurrency::MainActor final public func viewer(isDirect: Swift::Bool = false, screenId: Swift::String, onMessageReceived: ((Swift::String) -> Swift::Void)? = nil, onErrorReceived: ((BabylAI::BabylAIError) -> Swift::Void)? = nil, onDismiss: (() -> Swift::Void)? = nil) -> some SwiftUICore::View
   
+  @_Concurrency::MainActor final public func conversationView(conversationId: Swift::String, onOpened: ((_ conversationId: Swift::String, _ isClosed: Swift::Bool) -> Swift::Void)? = nil, onFailed: ((_ conversationId: Swift::String, _ failure: BabylAI::BabylAIConversationOpenFailure) -> Swift::Void)? = nil, onMessageReceived: ((Swift::String) -> Swift::Void)? = nil, onErrorReceived: ((BabylAI::BabylAIError) -> Swift::Void)? = nil, onDismiss: (() -> Swift::Void)? = nil) -> some SwiftUICore::View
+  
+  @_Concurrency::MainActor final public func conversationViewController(theme: BabylAI::BabylAITheme, conversationId: Swift::String, onOpened: ((_ conversationId: Swift::String, _ isClosed: Swift::Bool) -> Swift::Void)? = nil, onFailed: ((_ conversationId: Swift::String, _ failure: BabylAI::BabylAIConversationOpenFailure) -> Swift::Void)? = nil, onMessageReceived: ((Swift::String) -> Swift::Void)? = nil, onErrorReceived: ((BabylAI::BabylAIError) -> Swift::Void)? = nil) -> UIKit::UIViewController
+  @_Concurrency::MainActor final public func presentConversation(theme: BabylAI::BabylAITheme, conversationId: Swift::String, onOpened: ((_ conversationId: Swift::String, _ isClosed: Swift::Bool) -> Swift::Void)? = nil, onFailed: ((_ conversationId: Swift::String, _ failure: BabylAI::BabylAIConversationOpenFailure) -> Swift::Void)? = nil)
   @_Concurrency::MainActor final public func viewerController(theme: BabylAI::BabylAITheme, isDirect: Swift::Bool = false, screenId: Swift::String, onMessageReceived: ((Swift::String) -> Swift::Void)? = nil, onErrorReceived: ((BabylAI::BabylAIError) -> Swift::Void)? = nil) -> UIKit::UIViewController
   @_Concurrency::MainActor final public func presentActiveChat(theme: BabylAI::BabylAITheme, screenId: Swift::String)
   @_Concurrency::MainActor final public func present(theme: BabylAI::BabylAITheme, screenId: Swift::String)
@@ -626,6 +642,7 @@ extension BabylAI::ThemedColorReader : Swift::Sendable {}
 extension BabylAI::AblyMessageActionType : Swift::Equatable {}
 extension BabylAI::AblyMessageActionType : Swift::Hashable {}
 extension BabylAI::AblyMessageActionType : Swift::RawRepresentable {}
+extension BabylAI::BabylAIConversationOpenFailure : Swift::Hashable {}
 extension BabylAI::FeedbackRating : Swift::Hashable {}
 extension BabylAI::FeedbackRating : Swift::RawRepresentable {}
 extension BabylAI::FeedbackState : Swift::Hashable {}
